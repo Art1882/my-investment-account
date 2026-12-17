@@ -1,24 +1,24 @@
 {
-  "asOf": "2026-12-17T07:19:24.063614+00:00",
-  "fxUsdMyr": 4.191999912261963,
+  "asOf": "2026-12-17T18:27:10.533919+00:00",
+  "fxUsdMyr": 4.179999828338623,
   "assets": {
     "gold": {
       "symbol": "GLDM",
       "name": "Gold",
-      "usd": 72.3499984741211,
-      "previousUsd": 73.20999908447266
+      "usd": 73.5,
+      "previousUsd": 72.3499984741211
     },
     "usa": {
       "symbol": "SPY",
       "name": "US Shares",
-      "usd": 696.1500244140625,
-      "previousUsd": 688.5700073242188
+      "usd": 717.530029296875,
+      "previousUsd": 696.1500244140625
     },
     "asia": {
       "symbol": "AIA",
       "name": "Asia Shares",
-      "usd": 106.0199966430664,
-      "previousUsd": 102.66999816894531
+      "usd": 109.93000030517578,
+      "previousUsd": 106.0199966430664
     }
   },
   "source": "Delayed Yahoo Finance market data"
